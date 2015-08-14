@@ -5,3 +5,4 @@
 | 2:00 ~ 3:10 | 송희 | sublime text 환경설정, UI - 글쓰기 form, mysql 설정 |
 | 3:10 ~ 4:00 | 희수 | localhost:8080에 hello world 띄우기! |
 | 4:20 ~ 5:30 | 희수 | 웹서버-DB연결 |
+| 5:40 ~ 6:00 | 기범 | 깃헙에 push! 끄읏 |
