@@ -4,7 +4,7 @@
 <br>
 ***
 <br>
-[Jank Free](http://jankfree.org/)**<br>Jank Free에 대한 모든 것</b><br>
+[Jank Free](http://jankfree.org/)**<b>Jank Free에 대한 모든 것</b><br>
 [60fps On The Web](http://engineering.flipboard.com/2015/02/mobile-web/#DrawingModes)Flipp Board의 나름의 해결책<br>
 [모바일 웹 앱 성능 최적화 방법들](http://readme.skplanet.com/?p=4437)국내 자료<br>
 [렌더링 성능 향상](http://wikibook.co.kr/article/web-sites-optimization-3/)<br>
