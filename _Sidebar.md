@@ -1,3 +1,7 @@
+### Links
+- [[feature list | https://docs.google.com/spreadsheets/d/15S8oF_sjQ7A7TuVjJvwCBJV_deaDFyFwhcEMXWDLofA/edit#gid=1088799123]]
+- [[layout | https://drive.google.com/file/d/0B_6GqL8VHwzGbzBOUkNuM3RKbDA/view]]
+
 ### study
 - [[SQL | SQL]]
 - [[일정추정을 빙자한 복습 시간 | 일정추정을 빙자한 복습 시간]]
