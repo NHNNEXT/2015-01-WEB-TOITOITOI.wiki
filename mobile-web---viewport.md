@@ -1,0 +1,3 @@
+- [참고 : mdn](https://developer.mozilla.org/ko/docs/Mozilla/Mobile/Viewport_meta_tag)
+- 속편하게 [네이버 모바일 페이지](http://m.naver.com/)를 베끼자
+  - `<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no">`
