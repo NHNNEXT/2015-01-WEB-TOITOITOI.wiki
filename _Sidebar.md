@@ -1,13 +1,16 @@
-### Links
+## Links
 - [[feature list | https://docs.google.com/spreadsheets/d/15S8oF_sjQ7A7TuVjJvwCBJV_deaDFyFwhcEMXWDLofA/edit#gid=1088799123]]
 - [[layout | https://drive.google.com/file/d/0B_6GqL8VHwzGbzBOUkNuM3RKbDA/view]]
 
-### study
+## study
+### server
 - [[SQL | SQL]]
 - [[일정추정을 빙자한 복습 시간 | 일정추정을 빙자한 복습 시간]]
-- [[모바일 웹의 애니메이션 버벅거림 | 모바일 웹에서의 버벅거림 현상 (Jank)]]
+### mobile web
+- [[애니메이션 버벅거림 | 모바일 웹에서의 버벅거림 현상 (Jank)]]
+- [[viewport | ]]
 
-### 회의록 / 회고록
+## 회의록 / 회고록
 - [[0702 1차 사용자 조사 질문지 | 0702 1차 사용자 조사 질문지]]
 - [[0702 회의록 | 0702 회의록]]
 - [[0707 회의록 | 0707 회의록]]
