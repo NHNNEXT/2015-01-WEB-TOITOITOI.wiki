@@ -5,7 +5,6 @@
 # study
 
 ### server
-- [[SQL | SQL]]
 - [[일정추정을 빙자한 복습 시간 | 일정추정을 빙자한 복습 시간]]
 
 ### mobile web
