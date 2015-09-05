@@ -1,4 +1,24 @@
-깃 공부하신다니까 자료 던져드립니닷
+# basic learning materials
 * http://learnbranch.urigit.com/ : 직접 명령을 쳐 보며 배울 수 있고, interactive하게 브랜치를 시각화해서 보여줘요!
 * https://www.atlassian.com/git/tutorials/ : 항목별로 명령어가 나누어져 있어요! (Setting up a repository - init, clone / Saving changes - add, commit / Inspecting a repository - status, log / Undoing Changes - checkout, reset / Rewriting history - rebase)
 * https://git-scm.com/book/en/v2/Getting-Started-Git-Basics : 공식 사이트 위엄ㅋㅋ. 하지만 다른 자료들에 비해 설명이 더 재밌지는 않아요.
+
+# concepts
+* 처음 사용시에는 `add`-`commit`-`push`만 기억하세요! 일단 익숙해집시다
+* 현재 상태가 궁금해지기 시작했다면, `git log`, `git status`를 공부하세요
+* ---- 여기까지 하면, 깃은 로그를 남기는 용으로, 깃헙은 코드를 공유하는 클라우드용으로 썼을 거에요 ----
+* 하지만 깃은 버전관리툴! `git checkout`을 공부하세요. 특정 시점으로 돌아갑니다.
+* 이제부턴 구체적으로 궁금한 상황들이 생길거예요. 검색을 생활화합시다.
+  * 구글에서 `git + 구체적인 상황을 영어로` 검색하면 잘 나와요. (ex - git discard last commit)
+  * 보통 커밋에 관련된 상황은 push한 경우와 아닌 경우로 나뉘어요. 검색할 때 상황에 맞춰 after push 등을 붙여주세요. (ex - change commit message after push)
+* track, ignore
+  * 깃은 관리(track)하는 파일에 대해서만 변경사항을 지켜봐요.
+  * 아예 새로운 파일(untracked file)을 만들었다면
+    * 앞으로 관리할 파일이라면 git add 를 통해 관리할 파일 목록에 추가해 주고,
+    * 계속 존재할 파일이지만 깃에서 관리하지는 않을 거라면(ex - 이클립스의 .project 파일, 자바 빌드 결과물인 .class 등) .gitignore 파일에 파일명을 등록해주세요
+    * 임시로 존재하는 파일이라면 add하지 말고 그냥 무시하면 돼요!
+
+# specific scenario
+우리가 궁금해서 찾아 본 상황들
+* 이미 add해 버린 파일을 ignore(+untrack)하게 하자 : [`git rm --cached`](http://stackoverflow.com/questions/1274057/making-git-forget-about-a-file-that-was-tracked-but-is-now-in-gitignore)
+* 리모트 브랜치 상황을 알아보자 : [`git ls-remote`](http://gitready.com/intermediate/2009/02/13/list-remote-branches.html)
