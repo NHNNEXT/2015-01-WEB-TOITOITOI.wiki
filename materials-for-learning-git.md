@@ -21,6 +21,7 @@
     * 임시로 존재하는 파일이라면 add하지 말고 그냥 무시하면 돼요!
 * local, remote
 * HEAD
+* rebase
 
 # specific scenario
 우리가 궁금해서 찾아 본 상황들
