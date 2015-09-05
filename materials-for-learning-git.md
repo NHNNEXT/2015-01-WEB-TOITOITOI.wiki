@@ -11,6 +11,7 @@
 * 하지만 깃은 버전관리툴!
   * 브랜치를 공부해보세요.
   * `git checkout`을 공부하세요. 특정 시점(commit, branch)으로 돌아갑니다.
+  * diff도 커밋별, 브랜치별로 비교할 수도 있어요.
 * 이제부턴 구체적으로 궁금한 상황들이 생길거예요. 검색을 생활화합시다.
   * 구글에서 `git + 구체적인 상황을 영어로` 검색하면 잘 나와요. (ex - git discard last commit)
   * 보통 커밋에 관련된 상황은 push한 경우와 아닌 경우로 나뉘어요. 검색할 때 상황에 맞춰 after push 등을 붙여주세요. (ex - change commit message after push)
