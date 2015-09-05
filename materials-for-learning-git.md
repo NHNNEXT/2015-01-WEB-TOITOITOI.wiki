@@ -30,8 +30,9 @@
 * HEAD
 * rebase
   * rebase는 오픈소스 프로젝트 관리에 주로 씁니다. 트리의 모양을 이쁘게 관리하기 위해서죠. 프로젝트 진행중에 사용할 일은 많지 않습니다. 하지만 배워두면 좋아요. [참고](https://dogfeet.github.io/articles/2012/git-merge-rebase.html)
+  * [주의사항](https://git-scm.com/book/ko/v1/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-Rebase%ED%95%98%EA%B8%B0#Rebase의-위험성)
 * stash
-  * git pull을 하려는데 conflict가 난다! 하면 git stash로 내 작업물을 잠깐 저장해둔 다음, pull을 받은 다음 stash했던 작업물을 다시 적용합니다. 그 동안 내가 작업한게 매우매우 많다면 비추. 내 작업량이 적고 pull받아야 할 게 많을 때, 이 명령어를 사용하면 좋습니다. [참고](https://git-scm.com/book/ko/v1/Git-도구-Stashing) [주의사항](https://git-scm.com/book/ko/v1/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-Rebase%ED%95%98%EA%B8%B0#Rebase의-위험성)
+  * git pull을 하려는데 conflict가 난다! 하면 git stash로 내 작업물을 잠깐 저장해둔 다음, pull을 받은 다음 stash했던 작업물을 다시 적용합니다. 그 동안 내가 작업한게 매우매우 많다면 비추. 내 작업량이 적고 pull받아야 할 게 많을 때, 이 명령어를 사용하면 좋습니다. [참고](https://git-scm.com/book/ko/v1/Git-도구-Stashing)
 * reset
   * `git reset --option toSomeCommit` 형식으로 사용합니다. 지금 작업중인 브랜치(혹은 커밋 묶음)을 toSomeCommit에서 다시 시작하고 싶을 때 사용하면 됩니다. 리셋에는 다섯가지 옵션이나 있지만, 제가 주로 쓰는건 `--mixed`와 `--hard`입니다. mixed는 아직 푸시하지 않은 커밋을 다시 정리해서 커밋하고 싶을 때, hard는 내 작업물을 싹 날리고 다시 시작하고 싶을 때 사용합니다. 물론, 이미 push한 커밋에 대해서는 적용하기 어렵습니다.
 
