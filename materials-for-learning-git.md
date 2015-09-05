@@ -22,6 +22,7 @@
 * local, remote
 * HEAD
 * rebase
+* stash
 
 # specific scenario
 우리가 궁금해서 찾아 본 상황들
