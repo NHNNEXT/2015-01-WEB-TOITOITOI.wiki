@@ -24,6 +24,7 @@
   * 아예 새로운 파일(untracked file)을 만들었다면
     * 앞으로 관리할 파일이라면 git add 를 통해 관리할 파일 목록에 추가해 주고,
     * 계속 존재할 파일이지만 깃에서 관리하지는 않을 거라면(ex - 이클립스의 .project 파일, 자바 빌드 결과물인 .class 등) .gitignore 파일에 파일명을 등록해주세요
+    * 사용중인 언어에 따른 .gitignore 가이드 파일이 [여기](https://github.com/github/gitignore) 있습니다.
     * 임시로 존재하는 파일이라면 add하지 말고 그냥 무시하면 돼요!
 * local, remote
 * HEAD
