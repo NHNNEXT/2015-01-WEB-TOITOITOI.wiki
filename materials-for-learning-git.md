@@ -1,3 +1,7 @@
+# Tools
+* [Github Desktop](https://desktop.github.com)
+* [SourceTree](https://www.sourcetreeapp.com) 강추
+
 # basic learning materials
 * http://learnbranch.urigit.com/ : 직접 명령을 쳐 보며 배울 수 있고, interactive하게 브랜치를 시각화해서 보여줘요!
 * https://www.atlassian.com/git/tutorials/ : 항목별로 명령어가 나누어져 있어요! (Setting up a repository - init, clone / Saving changes - add, commit / Inspecting a repository - status, log / Undoing Changes - checkout, reset / Rewriting history - rebase)
@@ -24,7 +28,9 @@
 * local, remote
 * HEAD
 * rebase
+  * rebase는 오픈소스 프로젝트 관리에 주로 씁니다. 트리의 모양을 이쁘게 관리하기 위해서죠. 프로젝트 진행중에 사용할 일은 많지 않습니다. 하지만 배워두면 좋아요. [참고](https://dogfeet.github.io/articles/2012/git-merge-rebase.html)
 * stash
+  * git pull을 하려는데 conflict가 난다! 하면 git stash로 내 작업물을 잠깐 저장해둔 다음, pull을 받은 다음 stash했던 작업물을 다시 적용합니다. 그 동안 내가 작업한게 매우매우 많다면 비추. 내 작업량이 적고 pull받아야 할 게 많을 때, 이 명령어를 사용하면 좋습니다. [참고](https://git-scm.com/book/ko/v1/Git-도구-Stashing)
 
 # specific scenario
 우리가 궁금해서 찾아 본 상황들
