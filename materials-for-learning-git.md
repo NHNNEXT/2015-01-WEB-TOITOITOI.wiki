@@ -31,9 +31,11 @@
 * local, remote
     * local은 내 컴퓨터에서 깃을 관리하는것
     * remote는 다른 컴퓨터에서 깃을 관리하는것!
-    * remote 등록 : git remote add pb(remote이름) https://github.com/dragonist/2015-02-HTML5(remote 실제 주소)
-    * remote 에 push 하기 : git push pb(remote이름) master(브렌치 이름)
-    * 보통 git remote add orgin https://github.com/dragonist/2015-02-HTML5 (이렇게 중심으로 둘 remote 이름은 orgin으로 하는 경향이 있음! 하지만 remote 이름은 아무거나 다 괜찮아요!)
+    * remote 등록     
+`git remote add pb`(remote이름) `https://github.com/dragonist/2015-02-HTML5`(remote 실제 주소)
+    * remote 에 push 하기     
+`git push pb`(remote이름) `master`(브렌치 이름)
+    * 보통 `git remote add orgin https://github.com/dragonist/2015-02-HTML5` (이렇게 중심으로 둘 remote 이름은 orgin으로 하는 경향이 있음! 하지만 remote 이름은 아무거나 다 괜찮아요!)
 * HEAD
 * 로컬 저장소 자유자재로 가지고 놀기
   * stash
