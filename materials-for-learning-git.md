@@ -6,6 +6,7 @@
 * http://learnbranch.urigit.com/ : 직접 명령을 쳐 보며 배울 수 있고, interactive하게 브랜치를 시각화해서 보여줘요!
 * https://www.atlassian.com/git/tutorials/ : 항목별로 명령어가 나누어져 있어요! (Setting up a repository - init, clone / Saving changes - add, commit / Inspecting a repository - status, log / Undoing Changes - checkout, reset / Rewriting history - rebase)
 * https://git-scm.com/book/en/v2/Getting-Started-Git-Basics : 공식 사이트 위엄ㅋㅋ. 하지만 다른 자료들에 비해 설명이 더 재밌지는 않아요.
+* http://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide : 'for beginners'!
 
 # concepts
 * 처음 사용시에는 `add`-`commit`-`push`만 기억하세요! 일단 익숙해집시다
