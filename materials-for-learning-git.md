@@ -1,6 +1,6 @@
 # Tools
 * [Github Desktop](https://desktop.github.com)
-* [SourceTree](https://www.sourcetreeapp.com) 강추
+* [SourceTree](https://www.sourcetreeapp.com) 강추 *2
 
 # basic learning materials
 * http://learnbranch.urigit.com/ : 직접 명령을 쳐 보며 배울 수 있고, interactive하게 브랜치를 시각화해서 보여줘요!
@@ -27,7 +27,13 @@
     * 계속 존재할 파일이지만 깃에서 관리하지는 않을 거라면(ex - 이클립스의 .project 파일, 자바 빌드 결과물인 .class 등) .gitignore 파일에 파일명을 등록해주세요
     * 사용중인 언어에 따른 .gitignore 가이드 파일이 [여기](https://github.com/github/gitignore) 있습니다.
     * 임시로 존재하는 파일이라면 add하지 말고 그냥 무시하면 돼요!
+    * [여기](https://www.gitignore.io/) 검색창에 현재 프로젝트에서 쓰고있는 기술을 쓰면 gitignore파일이 만들어 집니다.
 * local, remote
+    * local은 내 컴퓨터에서 깃을 관리하는것
+    * remote는 다른 컴퓨터에서 깃을 관리하는것!
+    * remote 등록 : git remote add pb(remote이름) https://github.com/dragonist/2015-02-HTML5(remote 실제 주소)
+    * remote 에 push 하기 : git push pb(remote이름) master(브렌치 이름)
+    * 보통 git remote add orgin https://github.com/dragonist/2015-02-HTML5 (이렇게 중심으로 둘 remote 이름은 orgin으로 하는 경향이 있음! 하지만 remote 이름은 아무거나 다 괜찮아요!)
 * HEAD
 * 로컬 저장소 자유자재로 가지고 놀기
   * stash
