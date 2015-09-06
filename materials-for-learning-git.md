@@ -45,3 +45,4 @@
 우리가 궁금해서 찾아 본 상황들
 * 이미 add해 버린 파일을 ignore(+untrack)하게 하자 : [`git rm --cached`](http://stackoverflow.com/questions/1274057/making-git-forget-about-a-file-that-was-tracked-but-is-now-in-gitignore)
 * 리모트 브랜치 상황을 알아보자 : [`git ls-remote`](http://gitready.com/intermediate/2009/02/13/list-remote-branches.html)
+  * 그리고 로컬 브랜치에서 트래킹하기 : [`git checkout --track -b`](http://stackoverflow.com/questions/9537392/git-fetch-remote-branch)
