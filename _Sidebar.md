@@ -13,7 +13,7 @@
 - [[viewport | mobile-web---viewport]]
 
 ### jstl
-- [[jstl 함수 | ]]
+- [[jstl 함수 | JSTL의 유용한 함수]]
 
 ### [[git|materials-for-learning-git]]
 
