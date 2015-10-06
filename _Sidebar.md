@@ -12,7 +12,7 @@
 ### mobile web
 - [[애니메이션 버벅거림 | 모바일 웹에서의 버벅거림 현상 (Jank)]]
 - [[viewport | mobile-web---viewport]]
-- [[input:focus | 텍스트 입력란 focus시에 일어나는 문제]]
+- [[input:focus | 모바일 브라우저에서 텍스트 입력란 focus시에 일어나는 문제]]
 
 ### jstl
 - [[JSTL의 유용한 함수들 | JSTL의 유용한 함수들]]
