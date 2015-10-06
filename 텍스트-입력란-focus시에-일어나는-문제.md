@@ -1,0 +1,3 @@
+(ios safari 기준으로) 텍스트 입력란을 터치하는 순간, fixed 엘리먼트인 경우 그 position을 잃고, 화면의 스크롤이 가장 위(해당 엘리먼트의 위치)로 자동으로 옮겨간다. (issue #54)
+- fixed element가 위치를 유지하기 위해서는 [뷰티토이님이 찾은 stackoverflow글](http://stackoverflow.com/questions/14492613/ios-ipad-fixed-position-breaks-when-keyboard-is-opened)을 참고
+- 스크롤 위치는, 수동으로 있던 자리로 다시 옮긴다. [commit code](https://github.com/NHNNEXT/2015-01-WEB-TOITOITOI/commit/09604e041e5dcb5700bd169bd0aec82f5e462552#diff-8d930c5802f826605db0826ec6e25011R306) 참고
