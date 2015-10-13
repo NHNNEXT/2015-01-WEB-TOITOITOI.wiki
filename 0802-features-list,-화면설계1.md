@@ -31,4 +31,6 @@
 ---------
 
 화면설계ver1.
-![화면설계 1](http://dl.dropbox.com/s/aor5tbo4z736cbc/%ED%8C%8C%EC%9D%BC%202015.%208.%206.%20%EC%98%A4%ED%9B%84%2011%2025%2016.jpeg)
+![layout3](https://cloud.githubusercontent.com/assets/5011544/10446916/84f2ebca-71ba-11e5-8861-95c9e7140e6e.jpeg)
+![layout2](https://cloud.githubusercontent.com/assets/5011544/10446917/84f59c12-71ba-11e5-9e5f-aba10b8729a6.jpeg)
+![layout1](https://cloud.githubusercontent.com/assets/5011544/10446918/84fad90c-71ba-11e5-8d43-b8afddd6613d.jpeg)
