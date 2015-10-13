@@ -32,3 +32,9 @@ Web : ipad, pc, laptop 기준
 # 다음 시간에는 
 * 개인 (혼자) / 카페비치 web (=익명 (?동일)) - 1주차 
 * 디자인 / 기획 정리 - 1주차
+
+
+
+# 보드 사진
+![board1](https://cloud.githubusercontent.com/assets/5011544/10446971/faf0018c-71ba-11e5-9268-16cc55e36db0.jpeg)
+![board2](https://cloud.githubusercontent.com/assets/5011544/10446970/faed86aa-71ba-11e5-8dcb-b6ce40e5ad01.jpeg)
