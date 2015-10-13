@@ -1,3 +1,5 @@
+# [[회의록 / 회고록]]
+
 # Links
 - [[feature list | https://docs.google.com/spreadsheets/d/15S8oF_sjQ7A7TuVjJvwCBJV_deaDFyFwhcEMXWDLofA/edit#gid=1088799123]]
 - [[layout | https://drive.google.com/file/d/0B_6GqL8VHwzGbzBOUkNuM3RKbDA/view]]
@@ -20,6 +22,3 @@
 ### 프론트 잡기술
 
 ### [[git|materials-for-learning-git]]
-
-
-# [[회의록 / 회고록]]
