@@ -1,4 +1,5 @@
-# [[회의록 / 회고록]]
+# 회의록 / 회고록
+- [[lists | 회의록 / 회고록]]
 
 # Links
 - [[feature list | https://docs.google.com/spreadsheets/d/15S8oF_sjQ7A7TuVjJvwCBJV_deaDFyFwhcEMXWDLofA/edit#gid=1088799123]]
@@ -21,4 +22,5 @@
 
 ### 프론트 잡기술
 
-### [[git|materials-for-learning-git]]
+### git
+- [[materials | materials-for-learning-git]]
