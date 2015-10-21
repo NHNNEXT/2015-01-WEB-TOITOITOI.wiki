@@ -2,7 +2,7 @@
 - [[lists | 회의록 / 회고록]]
 
 # Links
-- [[feature list | https://docs.google.com/spreadsheets/d/15S8oF_sjQ7A7TuVjJvwCBJV_deaDFyFwhcEMXWDLofA/edit#gid=1088799123]]
+- [[feature list | https://docs.google.com/spreadsheets/d/15S8oF_sjQ7A7TuVjJvwCBJV_deaDFyFwhcEMXWDLofA/edit?usp=sharing]]
 - [[layout | https://drive.google.com/file/d/0B_6GqL8VHwzGbzBOUkNuM3RKbDA/view]]
 
 # study
