@@ -1,5 +1,5 @@
 # 회의록 / 회고록
-- [[lists | 회의록 / 회고록]]
+- [[list | 회의록 / 회고록]]
 
 # Links
 - [[feature list | https://docs.google.com/spreadsheets/d/15S8oF_sjQ7A7TuVjJvwCBJV_deaDFyFwhcEMXWDLofA/edit?usp=sharing]]
