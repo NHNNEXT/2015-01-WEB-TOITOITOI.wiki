@@ -11,16 +11,13 @@
 - [[일정추정을 빙자한 복습 시간 | 일정추정을 빙자한 복습 시간]]
 - [[메이븐 적용 | 메이븐 적용]]
 - [[이미지 저장하기/보여주기 | 이미지 저장하기/보여주기]]
+- [[JSTL의 유용한 함수들 | JSTL의 유용한 함수들]]
 
 ### mobile web
 - [[애니메이션 버벅거림 | 모바일 웹에서의 버벅거림 현상 (Jank)]]
 - [[viewport | mobile-web---viewport]]
 - [[input:focus | 모바일 브라우저에서 텍스트 입력란 focus시에 일어나는 문제]]
 
-### jstl
-- [[JSTL의 유용한 함수들 | JSTL의 유용한 함수들]]
-
-### 프론트 잡기술
-
-### git
-- [[materials | materials-for-learning-git]]
+### etc
+- [[git materials | materials-for-learning-git]]
+- [[google analytics | https://docs.google.com/document/d/1tVzyIlucxB3ZpQOLUjVZAbuFm-zY-l9dQRd7gHl_a2o/edit?usp=sharing]]
