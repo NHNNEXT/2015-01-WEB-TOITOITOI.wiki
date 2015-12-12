@@ -9,7 +9,7 @@
 @PathVariable("dearName")String dear
 ````
 
-@PathVariable어노테이션을 사용하고 있었는데 {dear}의 값이 한글로 controller에 넘어오지 못하고 URI요청에서 디코딩 되어 이상한 값으로 서버에 넘어왔다. 그래서 서버는 이상한 uri로 들어온 요청이라서 mapping되는 컨트롤러가 없다는 에러를 알려주었다.
+Springd의 @PathVariable어노테이션을 사용하고 있었는데 {dear}의 값이 한글로 controller에 넘어오지 못하고 URI요청에서 디코딩 되어 이상한 값으로 서버에 넘어왔다. 그래서 서버는 이상한 uri로 들어온 요청이라서 mapping되는 컨트롤러가 없다는 에러를 알려주었다.
 
 URI에 있는 값도 utf8로 인코딩해서 받으려면 아래와 같이 하면된다. 
   - tomcat이 설치된 directory를 찾음.(finder사용하면 편리) 
