@@ -4,6 +4,7 @@
 # Links
 - [[feature list | https://docs.google.com/spreadsheets/d/15S8oF_sjQ7A7TuVjJvwCBJV_deaDFyFwhcEMXWDLofA/edit?usp=sharing]]
 - [[layout | https://drive.google.com/file/d/0B_6GqL8VHwzGbzBOUkNuM3RKbDA/view]]
+- [[API | 1208-회의록#api]]
 
 # study
 
