@@ -2,7 +2,7 @@
 [JDBC Template Example](http://davyjones2010.iteye.com/blog/1991927)
 
 -----
-###JdbcTamplate 관련삽질 기록
+####JdbcTamplate 관련 삽질 기록
 ```{.java}
 jdbcTemplate.queryForObject(sql,new BeanPropertyRowMapper<Reply>(Reply.class),id);
 ```
