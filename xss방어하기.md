@@ -26,7 +26,7 @@ Web.xml 설정 (characterEncodingFilter뒤에 두어야 함.)
 ```
 
 
-[Manual](https://github.com/naver/lucy-xss-servlet-filter/blob/master/doc/manual.md)
+[lucy-xss-servlet-fileter Manual](https://github.com/naver/lucy-xss-servlet-filter/blob/master/doc/manual.md)
 
 Q: Filtering 시점은 언제인가요 ?
 -A: URL 호출 시점이 아닌 서버코드에서 parameter 값을 획득하는 ServletRequest의 getParameter(), getParameterValues(), getParameterMap() 호출 시 필터링을 진행합니다.
