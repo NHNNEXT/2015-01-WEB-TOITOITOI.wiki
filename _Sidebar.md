@@ -16,6 +16,7 @@
 - [[RESTful URI 변수 한글 깨짐 | RESTful API URI 한글 깨짐 문제 해결]]
 - [[[Spring] Exception Handling for RESTAPI | [Spring] Exception Handling for RESTAPI ]]
 - [[[Spring] JDBC Template | [Spring] JDBC Template ]]
+- [[xss 방어하기 | xss 방어하기 ]]
 
 ### mobile web
 - [[애니메이션 버벅거림 | 모바일 웹에서의 버벅거림 현상 (Jank)]]
