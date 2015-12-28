@@ -17,6 +17,7 @@
 - [[[Spring] Exception Handling for RESTAPI | [Spring] Exception Handling for RESTAPI ]]
 - [[[Spring] JDBC Template | [Spring] JDBC Template ]]
 - [[xss 방어하기 | xss방어하기]]
+- [[[spring] InstantiationException | [spring] InstantiationException ]]
 
 ### mobile web
 - [[애니메이션 버벅거림 | 모바일 웹에서의 버벅거림 현상 (Jank)]]
