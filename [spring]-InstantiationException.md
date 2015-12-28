@@ -84,9 +84,8 @@ Here Serializable is an interface but i have represented it as a class using the
 
 **When will be this exception is thrown?**
  
-When we try to instantiate the following classes using the newInstance() method, then this exception will be thrown.
-
+When we try to instantiate the following classes using the newInstance() method, then this exception will be thrown.  
   1. Trying to instantiate an abstract class.  
   2.statements that involves instantiating an interface.  
   3.An array class  
-  4.A legitimate class that has no nullary constructor.  
+  4.A legitimate class that has no nullary constructor.   
