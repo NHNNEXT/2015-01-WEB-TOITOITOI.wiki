@@ -14,9 +14,9 @@ nested exception is java.lang.InstantiationException
 CadidateDear Model과 CandidateDAO를 생성 후 만난 에러   
 
 1. applicationContext 에서 문제가 있는지 살펴봤다. -> 문제가 없다.
-2. Exception이름을 검색해서 어떤 종류의 에러인지 파악
-추상클래스를 생성하라고 하니까 못하겠어! 라고 하는 에러라는 결과가 많았다.   
-나는 추상클래스는 만든적이없는데?
+2. Exception이름을 검색해서 어떤 종류의 에러인지 파악.  
+'니가 추상클래스를 생성하라고 하는데 난 못하겠어!' 라는 뜻이라는 검색 결과가 많았다.       
+응? 나는 추상클래스는 만든적이없는데? 뭐지?
 3. CandidateDAO bean생성 문제라고 생각했는데, 자세히 보니 CandidateDear가 문제였다.
 ````
 Instatiation 
