@@ -1,3 +1,6 @@
+# 참고 자료
+* 봄퇴가 정리한 [구글닥스](https://docs.google.com/document/d/1tVzyIlucxB3ZpQOLUjVZAbuFm-zY-l9dQRd7gHl_a2o/)
+
 ### bounce_exit
 * 토이토이들 ! 늦게 올려서 죄송합니다.
 * 구글 애널리틱스는 측정항목(Metrics)과 측정지표(Demenstion) 이 두개만 잘 알아도 80% 이상을 안다고 봐도 무방할 거 같아요 ㅋㅋㅋ  
@@ -14,6 +17,5 @@
 * 우리는 지금 유입페이지랑 이탈페이지가 동일하니깐 bounce 만 의미가 있을 것 같습니다.
 
 * GA 에 맞춤설정에 들어가시면 첫번째, 두번째 측정항목 (가로줄) 이 Exits, Exit rate 이고 세번째, 네번째가 Bounce, bounce rate입니다
-
 
 
