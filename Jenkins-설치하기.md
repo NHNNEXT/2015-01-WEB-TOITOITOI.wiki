@@ -5,7 +5,7 @@
 
 그래서 일단은 tomcat을 하나 더 설치해 줄게요. 
  
-[tomcat 8 설치 참조 링크](http://jangae72.tistory.com/32#recentTrackback)
+[tomcat 8 설치 참조 링크](http://jangae72.tistory.com/32#recentTrackback)   
 1. http://tomcat.apache.org/ 에 방문하고 다운받을 버전을 선택합니다.
 2. zip, tar.gz 링크에서 우클릭 > '링크 주소 복사'
 3. 다운 받을 서버의 터미널에서 
