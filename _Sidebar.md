@@ -30,4 +30,4 @@
 
 ### etc
 - [[git materials | materials-for-learning-git]]
-- [[google analytics | https://docs.google.com/document/d/1tVzyIlucxB3ZpQOLUjVZAbuFm-zY-l9dQRd7gHl_a2o/edit?usp=sharing]]
+- [[Google Analytics]]
