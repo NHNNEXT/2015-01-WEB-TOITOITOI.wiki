@@ -1,7 +1,6 @@
-### 팀 이름(name) : Toi toi toi    
+### 팀 이름(name) : Toi toi toi       
 ('아자아자 화이팅!'의 독일어 버전, German way of wishing good luck.)
-
-### 팀원 및 역할 (members and roles)
+## 팀원 및 역할 (members and roles)  
 ### 깃토이 (git toi)
 * 우리팀의 기술 고문, Git Master
 * dearhere WEB Front side
@@ -26,7 +25,7 @@
 * dearhere 서비스가 런칭할 수 있는 장소 섭외.
 * 빨리 출시한 후 실험 결과를 보고 개선하자고 독려함.  
 
-### ToiToiToi 특징  
+## ToiToiToi 특징
 * pair programming, mob coding 을 좋아합니다. 
 * 주 활동시간은 '오후 - 밤 - 늦은 밤' 입니다.
 * 문서화를 좋아하고, 그 필요성에 동의합니다.
