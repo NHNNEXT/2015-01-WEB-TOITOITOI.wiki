@@ -15,7 +15,7 @@
 * 디자이너와 더 나은 소통을 할 수 있는 방식을 팀원들에게 알려 줌.
 
 ### 플토이 (project toi)
-* 서버 개발자, Team Meister
+* 서버 개발자, Team Master
 * dearhere WEB Server side
 * 프로젝트 기간 내내 팀과 각 팀원이 pace를 잃지 않도록 도움.
 * spring을 담당한 이후로는 '봄토이'라고도 불림.
