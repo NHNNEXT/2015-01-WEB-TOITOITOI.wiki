@@ -1,3 +1,4 @@
+## 팀 소개
 ### 팀 이름(name) : Toi toi toi       
 ('아자아자 화이팅!'의 독일어 버전, German way of wishing good luck.)
 ## 팀원 및 역할 (members and roles)  
