@@ -34,7 +34,7 @@
 * 멀리 살고있는 소토이가 합류한 후, 화상통화로 회의하면서 google docs를 활용했습니다. 
 * 깃토이의 제안으로 pull request 방식으로 git 정책을 변경했습니다.
 * feature list 작성 후 해야할 일들을 github에서 이슈를 생성, 각 팀원이 담당하고 개발 완료 후 이슈를 close했습니다.
-* 이슈별 comment를 활용하여 서로의 code에 관해 질문하고 더 나은 방식으르 제안했습니다.
+* 이슈별 comment를 활용하여 서로의 code에 관해 질문하고 더 나은 방식으로 제안했습니다.
 
 ![임시](https://cloud.githubusercontent.com/assets/5011544/10475981/7fb9094e-7284-11e5-8610-41ec08968721.jpeg)
 
